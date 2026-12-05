@@ -1,5 +1,0 @@
-region = "eu-central-1"
-
-app_domain      = "labs.sentry360.io"
-api_domain      = "api.labs.sentry360.io"
-keycloak_domain = "auth.labs.sentry360.io"
