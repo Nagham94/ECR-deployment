@@ -1,0 +1,6 @@
+region              = "eu-central-1"
+sso_region          = "us-east-1"
+permission_set_name = "ECR-Controlpoint-Test"
+budget_alert_email  = "devops-team@example.com"
+requester_user_name = "requester.username"
+labs_runtime_sso_user_name = "abdelrahman.username"
