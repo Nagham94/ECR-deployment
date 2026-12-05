@@ -1,5 +1,0 @@
-region              = "eu-central-1"
-sso_region          = "us-east-1"
-permission_set_name = "ECR-Controlpoint-Test"
-budget_alert_email  = "N.Fathy@Control-Point.io"
-requester_user_name = "A.Shaaban@Control-Point.io"
